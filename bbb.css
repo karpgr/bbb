@@ -1,0 +1,93 @@
+* { 
+box-sizing: border-box; 
+}
+body { margin: 0; 
+font-family: Arial, sans-serif; 
+background: #f4fbf7; 
+color: #4e342e; 
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: #5d4037;
+  color: #e0f5ec;
+  padding: 20px;
+  text-align: center;
+  background-image: url("https://raw.githack.com/karpgr/bbb/e2443bcd2825db55e71147ffc078eeb8714941df/40a99f6e5c90d572e280a27a1fc3fd23.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #5d4037;  
+}
+
+.main {
+  flex: 1;
+  display: flex;
+}
+
+.menu {
+  width: 220px;
+  background: #ecf0f1;
+  padding: 10px;
+}
+.menu ul { 
+list-style: none; 
+margin: 0; 
+padding: 0; 
+}
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #2c3e50;
+  text-decoration: none;
+}
+.menu-link { 
+background: #bdc3c7; 
+margin-top: 4px; 
+}
+.menu a:hover { 
+background: #95a5a6; 
+}
+
+.submenu { display: none; 
+padding-left: 15px !important; 
+}
+.submenu.open { 
+display: block; 
+}
+
+.content { 
+flex: 1; 
+padding: 20px; 
+background: #fffaf5; 
+}
+.content label { 
+display: block; 
+margin-bottom: 15px; 
+color: #5d4037; 
+}
+.content input {
+  display: block;
+  width: 300px;
+  padding: 8px;
+  margin-top: 5px;
+  border: 2px solid #98d8bc; 
+  border-radius: 4px; 
+  background: #fff;
+}
+.content input:focus { 
+outline: none; 
+border-color: #8d6e63; 
+}
+
+.footer { 
+background: #4e342e; 
+color: #cdeede; 
+text-align: center; 
+padding: 15px; 
+}
